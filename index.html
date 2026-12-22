@@ -6,13 +6,13 @@
 <title>Küldetés: Időugrás</title>
 <meta name="claude:search" content="Játékos küldetés-briefing oldal egy ajándék átadásához: egy légballonon érkező zsákmányláda, rövid eligazítás és tizenkét iskolai feladat különböző tantárgyakból. Minden válasz egy szám, a szám a magyar ábécé egy betűje, a betűkből titkos üzenet áll össze. Élénk kék, arany és homokszínű, videojáték-hangulatú kincsvadász rejtvény.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Titan+One&family=Rubik:wght@400;500;700&display=swap&subset=latin-ext" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Rubik:wght@400;500;700&display=swap&subset=latin-ext" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--sky:light-dark(#1f78ff,#0f3f8f);--sky2:light-dark(#165fd6,#0b3070);--gold:#ffbf1f;--gold2:#ff8a00;--sand:light-dark(#f3ead0,#2b2a22);--sandink:light-dark(#2a2410,#f3ead0);--card:light-dark(#fffdf3,#3a3a2c);--ink:#fff;--ok:#3ee07a;--okd:light-dark(#18853f,#3ee07a);--line:light-dark(#d8caa0,#4a4636)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--sky);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
-h1,h2,.disp{font-family:"Titan One",Rubik,sans-serif;font-weight:400;line-height:1.05;margin:0}
+h1,h2,.disp{font-family:Fredoka,Rubik,sans-serif;font-weight:700;line-height:1.05;margin:0}
 .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
 button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
@@ -27,7 +27,7 @@ button{font:inherit;cursor:pointer}
 .signal{font-weight:700;font-size:14px;color:#cfe2ff;display:flex;gap:8px;align-items:center}
 .signal i{width:10px;height:10px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px var(--ok);animation:blink 1.2s infinite}
 @keyframes blink{50%{opacity:.25}}
-.badge{display:inline-block;margin:16px 0 12px;padding:6px 14px;border-radius:8px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2200;font-family:"Titan One",sans-serif;font-size:20px;transform:skew(-8deg);box-shadow:0 4px 0 #b35c00}
+.badge{display:inline-block;margin:16px 0 12px;padding:6px 14px;border-radius:8px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2200;font-family:Fredoka,sans-serif;font-weight:700;font-size:20px;transform:skew(-8deg);box-shadow:0 4px 0 #b35c00}
 .badge span{display:inline-block;transform:skew(8deg)}
 .hero h1{font-size:clamp(40px,8vw,64px);text-shadow:0 4px 0 var(--sky2)}
 .type{min-height:3.2em;font-size:18px;color:#e6f0ff;margin:14px 0 0;max-width:34ch}
@@ -55,7 +55,7 @@ button{font:inherit;cursor:pointer}
       <rect x="85" y="182" width="130" height="26" rx="8" fill="#ff8a00" stroke="#8a4b00" stroke-width="6"/>
       <path d="M98 214 L202 276 M202 214 L98 276" stroke="#c56a00" stroke-width="8" stroke-linecap="round"/>
       <rect x="132" y="228" width="36" height="32" rx="6" fill="#fff4c9" stroke="#8a4b00" stroke-width="5"/>
-      <text x="150" y="252" text-anchor="middle" font-family="Titan One,sans-serif" font-size="20" fill="#8a4b00">?</text>
+      <text x="150" y="252" text-anchor="middle" font-family="Fredoka,sans-serif" font-weight="700" font-size="20" fill="#8a4b00">?</text>
     </svg>
   </div>
 </header>
@@ -64,7 +64,7 @@ button{font:inherit;cursor:pointer}
 .brief{background:var(--sky2);padding:30px 0}
 .brief .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .step{background:rgba(255,255,255,.1);border-radius:14px;padding:16px 18px}
-.step b{display:block;font-family:"Titan One",sans-serif;font-weight:400;font-size:22px;color:var(--gold);margin-bottom:4px}
+.step b{display:block;font-family:Fredoka,sans-serif;font-weight:700;font-size:22px;color:var(--gold);margin-bottom:4px}
 .step p{margin:0;color:#e6f0ff}
 </style>
 <section class="brief" aria-label="Eligazítás">
@@ -78,13 +78,13 @@ button{font:inherit;cursor:pointer}
 <style>
 .ops{background:var(--sand);color:var(--sandink);padding:34px 0 44px}
 .ops h2{font-size:clamp(30px,5vw,42px);margin-bottom:6px}
-.ops h3{font-size:20px;margin:28px 0 10px;font-family:"Titan One",sans-serif;font-weight:400}
+.ops h3{font-size:20px;margin:28px 0 10px;font-family:Fredoka,sans-serif;font-weight:700}
 .ops .lead{margin:0 0 18px;opacity:.85}
 .tasks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .task{background:var(--card);border:3px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .task.ok{border-color:var(--okd)}
 .task header{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.task .no{font-family:"Titan One",sans-serif;font-size:22px;color:var(--gold2)}
+.task .no{font-family:Fredoka,sans-serif;font-weight:700;font-size:22px;color:var(--gold2)}
 .task .sub{font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--sky2);color:#fff}
 .task p{margin:0;flex:1}
 .task .ans{display:flex;align-items:center;gap:8px}
@@ -94,13 +94,13 @@ button{font:inherit;cursor:pointer}
 .code{gap:14px 18px}
 .code .w{display:flex;gap:5px}
 .code .col{display:flex;flex-direction:column;gap:4px;width:46px}
-.code span{display:grid;place-items:center;height:44px;border-radius:8px;background:#1b2a4a;color:var(--gold);font-family:"Titan One",sans-serif;font-size:20px}
+.code span{display:grid;place-items:center;height:44px;border-radius:8px;background:#1b2a4a;color:var(--gold);font-family:Fredoka,sans-serif;font-weight:700;font-size:20px}
 .code input{width:46px;min-height:44px;flex:none;padding:0;text-align:center;font-size:17px;font-weight:700}
 .code .lt{background:light-dark(#fff6d6,#3a3420)}
 label{font-weight:700;display:block;margin-bottom:6px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 input{flex:1 1 200px;font:inherit;font-size:18px;min-height:48px;padding:0 14px;border-radius:10px;border:3px solid var(--line);background:light-dark(#fff,#1e1e17);color:var(--sandink);text-transform:uppercase}
-.btn{min-height:48px;padding:0 20px;border-radius:10px;border:0;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2200;font-family:"Titan One",sans-serif;font-size:20px;box-shadow:0 4px 0 #b35c00}
+.btn{min-height:48px;padding:0 20px;border-radius:10px;border:0;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#3a2200;font-family:Fredoka,sans-serif;font-weight:700;font-size:20px;box-shadow:0 4px 0 #b35c00}
 .btn.ghost{background:none;box-shadow:none;border:3px solid var(--line);color:var(--sandink);font-family:Rubik,sans-serif;font-size:16px;font-weight:700}
 .final{max-width:640px}
 .msg{margin:12px 0 0;min-height:1.6em;font-weight:500}
@@ -137,7 +137,7 @@ input{flex:1 1 200px;font:inherit;font-size:18px;min-height:48px;padding:0 14px;
 @keyframes pop{from{transform:scale(.9);opacity:0}}
 .win h2{font-size:clamp(36px,7vw,56px)}
 .win p{font-size:19px;max-width:40ch;margin:12px auto 0}
-.win .loc{font-family:"Titan One",sans-serif;font-size:clamp(26px,5vw,38px);margin-top:16px}
+.win .loc{font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(26px,5vw,38px);margin-top:16px}
 footer{background:var(--sky2);color:#cfe2ff;text-align:center;padding:16px;font-size:14px}
 </style>
 <section class="win" id="win" aria-live="polite">
@@ -156,7 +156,7 @@ const MSG = "NÉZZ A BILLENTYŰZET ALÁ";
 const AB = "A Á B C CS D DZ DZS E É F G GY H I Í J K L LY M N NY O Ó Ö Ő P Q R S SZ T TY U Ú Ü Ű V W X Y Z ZS".split(" ");
 const TASKS = [
   {s:"Történelem", q:"1848 márciusának hányadik napján tört ki a forradalom Pesten?", a:15},
-  {s:"Sakk", q:"Hány bástyával kezd egy játékos a sakkban?", a:2},
+  {s:"Sakk", q:"Hány bástyával kezd egy játékos sakkban?", a:2},
   {s:"Földrajz", q:"Hány megyéje van Magyarországnak?", a:19},
   {s:"Biológia", q:"Hány betűből áll annak a szervünknek a neve, amelyben a kalapácsot, az üllőt és a kengyelt találod?", a:3},
   {s:"Bowling", q:"Hány bábut kell ledönteni egy strike-hoz?", a:10},
@@ -166,7 +166,7 @@ const TASKS = [
   {s:"Matematika", q:"Mi a következő szám a sorozatban? 1, 1, 2, 3, 5, 8, 13, 21, …", a:34},
   {s:"Fortnite", q:"Egy Solo meccs végén hány játékos nyerhet?", a:1},
   {s:"Matematika", q:"Egy egyenlő szárú háromszög szárszöge 104°. Hány fokos egy alapon fekvő szöge?", a:38},
-  {s:"Betűvadász", q:"Hány betűből áll ez a mondat: „Ne add fel, mindjárt megvan az a megoldás”?", a:33}
+  {s:"Betűvadász", q:"Hány betűből áll ez a mondat: „Ne add fel, mindjárt megvan az a megoldás!”?", a:33}
 ];
 
 // üzenet felbontása betűkre (kettős betűk egyben), majd feladatsorszámokra
